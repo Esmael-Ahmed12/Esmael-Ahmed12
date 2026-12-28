@@ -8,7 +8,10 @@
 
 <p align="center">
   <a href="https://esmael.is-a.dev"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/esmael-ahmed-3725bb118/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://scholar.google.com/citations?user=vFmi7GYAAAAJ&hl=en&oi=ao"><strong>Google Scholar</strong></a> &nbsp;·&nbsp;
   <a href="https://orcid.org/0000-0001-8144-1315"><strong>ORCID</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.researchgate.net/profile/Esmael-Abdu-3?ev=hdr_xprf"><strong>ResearchGate</strong></a> &nbsp;·&nbsp;
   <a href="https://appfactoryacademy.edu.et/"><strong>App Factory Academy</strong></a> &nbsp;·&nbsp;
   <a href="mailto:esmael.ahmed@wu.edu.et"><strong>Email</strong></a>
 </p>
@@ -36,7 +39,7 @@ Full-Stack Software Engineer, AI/ML Researcher, and Lecturer in Information Syst
 
 ### Research, Publications & Editorial Leadership
 
-* **Scholarly Impact:** **472+ Google Scholar citations** · **h-index: 5** · **i10-index: 5** across 17+ indexed works.
+* **Scholarly Impact:** **[526+ Google Scholar citations](https://scholar.google.com/citations?user=vFmi7GYAAAAJ&hl=en&oi=ao)** · **h-index: 5** · **i10-index: 5** across 17+ indexed works.
 * **NLP & AI Research:** Co-author of *Sing Me Amharic LLM* (accepted at **ACL 2027**), focusing on low-resource LLMs, Agentic RAG for LMS ecosystems, and medical/hyperspectral AI.
 * **Editorial & Peer Review:** Associate Editor at the *Abyssinia Journal of Engineering and Computing (AJEC)*; certified peer reviewer with **71+ verified reviews** across 10 international journals (*PLOS Digital Health*, *Applied Soft Computing*, *Interactive Learning Environments*, *Digital Health*, and more).
 
