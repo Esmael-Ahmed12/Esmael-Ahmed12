@@ -20,7 +20,7 @@
 
 ### About
 
-Full-Stack Software Engineer, AI/ML Researcher, and Lecturer in Information Systems at **Wollo University (Kombolcha Institute of Technology)**. I architect and deploy production web and mobile systems while leading **App Factory Academy**—an innovation and cloud/AI training hub launched by Wollo University in partnership with **Tulane University** and **Microsoft 4Afrika**.
+Full-Stack Software Engineer, AI/ML Researcher, and Lecturer in Information Systems at **Wollo University (Kombolcha Institute of Technology)**. I architect and deploy production web and mobile systems while leading **App Factory Academy**—originally launched by Wollo University in partnership with **Tulane University** and **Microsoft 4Afrika**, and now powered by strategic partner **DEMERA** (*Digital Enlightenment for Modern Ethiopian Reforms and Aspirations*) to deliver an intensive six-month technical residency bridging Ethiopian CS graduates with global cloud and AI careers.
 
 *Most of my production engineering repositories are private due to institutional and client IP. Below are live deployed platforms and verifiable research milestones.*
 
