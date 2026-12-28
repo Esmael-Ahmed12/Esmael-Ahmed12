@@ -1,16 +1,59 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Esmael Ahmed Abdu — Full-Stack Software Engineer & AI/ML Researcher" src="./assets/banner-light.svg" width="100%">
+</picture>
 
-<!--
-**Esmael-Ahmed12/Esmael-Ahmed12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br/>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://esmael.is-a.dev"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://orcid.org/0000-0001-8144-1315"><strong>ORCID</strong></a> &nbsp;·&nbsp;
+  <a href="https://appfactoryacademy.edu.et/"><strong>App Factory Academy</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:esmael.ahmed@wu.edu.et"><strong>Email</strong></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### About
+
+Full-Stack Software Engineer, AI/ML Researcher, and Lecturer in Information Systems at **Wollo University (Kombolcha Institute of Technology)**. I architect and deploy production web and mobile systems while leading **App Factory Academy**—an innovation and cloud/AI training hub launched by Wollo University in partnership with **Tulane University** and **Microsoft 4Afrika**.
+
+*Most of my production engineering repositories are private due to institutional and client IP. Below are live deployed platforms and verifiable research milestones.*
+
+---
+
+### Deployed Production Systems
+
+| Platform | Role & Stack | Architecture & Impact | Live |
+|---|---|---|---|
+| **App Factory Academy** | Head & Lead Architect · `React`, `Node.js`, `Android` | Official portal & mobile ecosystem coordinating **52+ active trainees** across AI, Cloud, DevOps, and Security certification tracks. | [Visit ↗](https://appfactoryacademy.edu.et/) |
+| **EthioLight LMS** | Full-Stack Engineer · `Next.js`, `Node.js`, `MySQL` | Custom e-learning platform featuring email/OTP authentication, **Chapa** payment gateway integration, and **Moodle** middleware. | [Visit ↗](https://ethiolightacademy.net/) |
+| **KIoT Feedback & Workflow** | Full-Stack Engineer · `React`, `Node.js`, `TypeScript` | Digital campus clearance and administrative feedback workflow engine deployed for university operations. | [Visit ↗](https://kiotfeedback.appfactoryacademy.edu.et/) |
+| **7Star Enterprise Platform** | Full-Stack Developer · `Web`, `cPanel` | Commercial enterprise web platform built for 7 Star General Trading PLC. | [Visit ↗](https://sevenstargeneraltrading.com/) |
+
+---
+
+### Research, Publications & Editorial Leadership
+
+* **Scholarly Impact:** **472+ Google Scholar citations** · **h-index: 5** · **i10-index: 5** across 17+ indexed works.
+* **NLP & AI Research:** Co-author of *Sing Me Amharic LLM* (accepted at **ACL 2027**), focusing on low-resource LLMs, Agentic RAG for LMS ecosystems, and medical/hyperspectral AI.
+* **Editorial & Peer Review:** Associate Editor at the *Abyssinia Journal of Engineering and Computing (AJEC)*; certified peer reviewer with **71+ verified reviews** across 10 international journals (*PLOS Digital Health*, *Applied Soft Computing*, *Interactive Learning Environments*, *Digital Health*, and more).
+
+---
+
+### Technical Stack
+
+| Domain | Technologies |
+|---|---|
+| **Frontend** | `React` · `Next.js` · `TypeScript` · `Tailwind CSS` · `JavaScript` |
+| **Backend & Data** | `Node.js` · `Laravel` · `Python` · `MySQL` · `REST & Webhooks` |
+| **Mobile & Systems** | `Kotlin` · `Java` · `C#` · `C++` |
+| **AI, NLP & Analytics** | `Machine Learning` · `Low-Resource LLMs` · `RAG` · `R / RStudio` · `LaTeX` |
+| **Cloud & DevOps** | `Microsoft Azure` · `AWS` · `GitHub Actions` · `cPanel / Phusion Passenger` |
+
+---
+
+<p align="center">
+  <sub>Open to senior full-stack engineering, AI/NLP research collaborations, and technical consulting.</sub>
+</p>
