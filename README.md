@@ -42,7 +42,7 @@ I also serve as Head and Coordinator of **App Factory Academy**—originally lau
 | **App Factory Academy** | Head & Lead Architect<br/>`React` `Node.js` `Android` | Official portal and mobile ecosystem coordinating **52+ active trainees** across AI, Cloud, DevOps, and Security certification tracks. | [Visit ↗](https://appfactoryacademy.edu.et/) |
 | **EthioLight LMS** | Full-Stack Engineer<br/>`Next.js` `Node.js` `MySQL` | Custom e-learning platform with email/OTP authentication, **Chapa** payment gateway integration, and **Moodle** middleware. | [Visit ↗](https://ethiolightacademy.net/) |
 | **KIoT Feedback & Workflow** | Full-Stack Engineer<br/>`React` `Node.js` `TypeScript` | Digital campus clearance and administrative feedback workflow engine deployed for university operations. | [Visit ↗](https://kiotfeedback.appfactoryacademy.edu.et/) |
-| **7Star Enterprise Platform** | Full-Stack Developer<br/>`Web` `cPanel` | Commercial enterprise web platform built and deployed for 7 Star General Trading PLC. | [Visit ↗](https://sevenstargeneraltrading.com/) |
+| **Seven Star Enterprise Platform** | Full-Stack Developer<br/>`Web` `cPanel` | Commercial enterprise web platform built and deployed for 7 Star General Trading PLC. | [Visit ↗](https://sevenstargeneraltrading.com/) |
 
 <sub>Explore full system case studies and interactive architecture notes on <a href="https://esmaelahmed.appfactoryacademy.edu.et">esmaelahmed.appfactoryacademy.edu.et</a>.</sub>
 
